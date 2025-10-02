@@ -1,0 +1,8 @@
+{
+    "Id" : "FriendlyLookingCrawlers",
+    "SteamWorkshop" : true,
+    "Name" : "Friendly Looking Crawlers",
+    "Description" : "Replacers spider-like Crawler graphics with blobby worms for people with arachnophobia.",
+    "ModVersion" : "1.0.0",
+    "GameVersion" : "0.14.0"
+}
